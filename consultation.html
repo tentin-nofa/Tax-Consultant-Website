@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax-Wise Planning</title>
+    <link rel="stylesheet" href="css/consultation.css">
+</head>
+<body>
+    <header>
+        <nav>
+         <div class="logo">Tax Consultant</div>
+             <ul class="nav-links">
+                 <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html">About Us</a></li>
+                 <li><a href="services.html">Services</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+                 <li><a href="payroll.html">Payroll</a></li>
+             </ul>
+         </div>
+       </nav>
+     </header>
+        <div class="container">
+            <div class="content">
+                <h1>Get tax-wise planning</h1>
+                <p>It all starts with a short, five-minute conversation with an IG Advisor to understand your goals.</p>
+                <ul>
+                    <li>Opportunities to reduce impact of tax</li>
+                    <li>Ways to optimize your retirement income</li>
+                    <li>New investment strategies</li>
+                </ul>
+                <p>Let’s get started.</p>
+            </div>
+            <div class="form-container">
+                <form id="taxForm">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                
+                    <label for="phone">Phone Number</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        placeholder="000-000-0000" 
+                        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" 
+                        required 
+                        title="Format: 000-000-0000"
+                    >
+                
+                    <label>Best way to contact you</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="contactMethod" value="call" required> Call me</label>
+                        <label><input type="radio" name="contactMethod" value="email"> Email me</label>
+                        <label><input type="radio" name="contactMethod" value="text"> Text me</label>
+                    </div>
+                
+                    <label for="time">Best time to call</label>
+                    <select id="time" required>
+                        <option value="">Please select</option>
+                        <option value="morning">Morning</option>
+                        <option value="afternoon">Afternoon</option>
+                        <option value="evening">Evening</option>
+                    </select>
+                
+                    <label for="assets">Approximate investable assets</label>
+                    <select id="assets" required>
+                        <option value="">Please select</option>
+                        <option value="less50k">Less than $50,000</option>
+                        <option value="50k-100k">$50,000 - $100,000</option>
+                        <option value="more100k">More than $100,000</option>
+                    </select>
+                
+                    <div class="checkbox">
+                        <label>
+                            <input type="checkbox" required>
+                            By completing this form, I consent to IG Wealth Management collecting and using my personal information.
+                        </label>
+                    </div>
+                
+                    <button type="submit">Submit</button>
+                    <button type="button" id="resetBtn">Reset</button>
+                </form>            
+            </div>
+        </div>
+        <footer>
+            <div class="container footer-wrapper">
+                <!-- Contact Section -->
+                <div class="footer-section contact">
+                    <h3>Contact</h3>
+                    <p>Jl. Batu Tulis Raya No. 52B,<br>Kebon Kelapa, Gambir,<br>Jakarta Pusat, 10120</p>
+                    <p>📞 (021) 3441308</p>
+                    <p>📞 (021) 3441309</p>
+                    <p>📧 contact@smco.co.id</p>
+                </div>
+        
+                <!-- Quick Links Section -->
+                <div class="footer-section quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">isi1</a></li>
+                        <li><a href="#">isi2</a></li>
+                        <li><a href="#">isi3</a></li>
+                        <li><a href="#">isi4</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+        
+                <!-- Follow Us Section -->
+                <div class="footer-section follow-us">
+                    <h3>Follow Us:</h3>
+                    <p>Instagram: <a href="#">smco.advisor</a></p>
+                    <p>LinkedIn: <a href="#">SMCO - Surya Mitra Consulting</a></p>
+                </div>
+            </div>
+        
+            <div class="footer-bottom">
+                <p>Copyright ©️ 2022 Surya Mitra Consulting | All Rights Reserved</p>
+            </div>
+        </footer> 
+    <script src="js/jquery"></script>
+    <script src="js/consultationevent.js"></script>
+</body>
+</html>

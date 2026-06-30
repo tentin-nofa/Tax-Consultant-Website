@@ -1,0 +1,144 @@
+
+<style>
+  .container { padding: 1rem 0; font-family: var(--font-sans); }
+  .section { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: 1rem; }
+  .section-header { display: flex; align-items: center; gap: 10px; margin-bottom: 0.75rem; cursor: pointer; user-select: none; }
+  .badge { font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: var(--border-radius-md); }
+  .badge-meet1 { background: #E6F1FB; color: #0C447C; }
+  .badge-meet2 { background: #EAF3DE; color: #27500A; }
+  .badge-both { background: #EEEDFE; color: #3C3489; }
+  .section h3 { font-size: 15px; font-weight: 500; margin: 0; color: var(--color-text-primary); }
+  .q-list { list-style: none; margin: 0; padding: 0; }
+  .q-item { display: flex; gap: 10px; padding: 7px 0; border-top: 0.5px solid var(--color-border-tertiary); font-size: 14px; line-height: 1.5; color: var(--color-text-primary); }
+  .q-num { font-size: 12px; font-weight: 500; color: var(--color-text-secondary); min-width: 20px; padding-top: 1px; }
+  .tip-box { background: var(--color-background-secondary); border-left: 3px solid #378ADD; border-radius: 0; padding: 0.75rem 1rem; margin-top: 1rem; font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+</style>
+<div class="container">
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet1">Meet 1</span>
+      <h3>Konsep Dasar Digital Forensic</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Apa definisi computer forensics dan apa dua syarat utama agar bukti digital dapat diterima di pengadilan?</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Sebutkan dan jelaskan 4 tahapan utama dalam investigasi forensik (identifikasi, preservasi, pengumpulan data, dan pemeriksaan).</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Apa perbedaan antara insider attack dan external attack? Berikan contoh masing-masing.</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Apa itu chain of custody dan mengapa penting dalam investigasi forensik?</span></li>
+      <li class="q-item"><span class="q-num">5.</span><span>Sebutkan minimal 4 aturan yang harus diikuti oleh forensic investigator.</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet1">Meet 1</span>
+      <h3>Volatile Data & Order of Volatility</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Apa yang dimaksud dengan volatile data? Berikan 3 contoh data yang bersifat volatile.</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Jelaskan urutan order of volatility dari yang paling volatile hingga paling tidak volatile.</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Mengapa data di CPU registers dan RAM harus dikumpulkan lebih dulu dibanding data di hard drive?</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet1">Meet 1</span>
+      <h3>File System & Storage</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Apa perbedaan HDD dan SSD dari segi cara kerja dan relevansinya dalam forensik?</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Apa itu NTFS, MFT (Master File Table), dan metadata? Apa fungsinya masing-masing?</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Jelaskan perbedaan NTFS Compression dan NTFS Encryption (EFS). Bagaimana cara kerja EFS?</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Sebutkan evolusi Linux file system dari ext hingga ext4 dan apa keunggulan ext4?</span></li>
+      <li class="q-item"><span class="q-num">5.</span><span>Apa perbedaan antara resident attributes dan nonresident attributes pada NTFS?</span></li>
+      <li class="q-item"><span class="q-num">6.</span><span>Jelaskan file system Macintosh: MFS, HFS, HFS+, dan APFS — apa perbedaan utama mereka?</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet1">Meet 1</span>
+      <h3>Image File & Kompresi</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Apa perbedaan raster image, vector image, dan metafile image? Sebutkan format file untuk masing-masing.</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Apa perbedaan lossy compression dan lossless compression? Format apa yang menggunakan masing-masing?</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Apa fungsi image file header dalam forensik? Apa yang terjadi jika header rusak?</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Sebutkan karakteristik dari format BMP, GIF, PNG, JPEG, dan TIFF.</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet1">Meet 1</span>
+      <h3>Forensic Tools (Software & Hardware)</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Sebutkan dan jelaskan fungsi minimal 3 software forensik (Autopsy, FTK Imager, OSForensics, Volatility).</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Apa itu bitstream imaging dan mengapa ini berbeda dari backup biasa?</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Apa fungsi hardware write blocker? Berikan contoh alat yang digunakan.</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Apa itu MD5 hash / SHA-256 checksum dan apa perannya dalam memverifikasi integritas bukti digital?</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet2">Meet 2</span>
+      <h3>Proses Investigasi Komputer</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Jelaskan 3 tahap metodologi investigasi forensik: Acquisition, Authentication, dan Analysis.</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Apa peran complainant dalam memulai investigasi? Apa yang terjadi jika kejahatan tidak dilaporkan?</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Apa perbedaan penanganan investigasi di lingkungan rumah (home) vs. lingkungan korporat?</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Sebutkan 5 komponen utama chain of evidence beserta penjelasannya.</span></li>
+      <li class="q-item"><span class="q-num">5.</span><span>Apa itu disk imaging? Mengapa write protection sangat penting saat melakukan disk imaging?</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet2">Meet 2</span>
+      <h3>Recovering & Deleting Data</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Mengapa file yang sudah dihapus masih bisa di-recover? Apa yang sebenarnya terjadi saat file dihapus di sistem operasi?</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Apa perbedaan high-level formatting dan low-level formatting?</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Jelaskan cara kerja perintah rm dan shred di Linux. Apa perbedaan hasilnya terhadap kemungkinan recovery?</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Sebutkan minimal 3 tools data recovery dan platform apa yang didukung.</span></li>
+      <li class="q-item"><span class="q-num">5.</span><span>Mengapa recovery software tidak boleh di-install di drive yang sama dengan data yang hilang?</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-meet2">Meet 2</span>
+      <h3>Partition Management (FDISK & DISKPART)</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Apa fungsi FDISK dan DISKPART? Apa perbedaan utama antara keduanya?</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Sebutkan minimal 5 perintah DISKPART beserta fungsinya (LIST, SELECT, DELETE, CLEAN, CREATE, dll.).</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Apa yang terjadi pada data ketika sebuah partisi dihapus? Apakah data langsung hilang?</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Apa itu MBR (Master Boot Record) dan GPT? Apa perannya dalam partisi disk?</span></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-both">Meet 1 & 2</span>
+      <h3>Profesionalisme & Dokumentasi</h3>
+    </div>
+    <ul class="q-list">
+      <li class="q-item"><span class="q-num">1.</span><span>Sebutkan aspek-aspek professional conduct yang harus dijaga selama investigasi forensik.</span></li>
+      <li class="q-item"><span class="q-num">2.</span><span>Apa saja kategori klasifikasi informasi dalam investigasi? (Top Secret, Secret, Confidential, dst.)</span></li>
+      <li class="q-item"><span class="q-num">3.</span><span>Apa yang dimaksud dengan timeframe analysis, data-hiding analysis, dan ownership analysis dalam pemeriksaan bukti?</span></li>
+      <li class="q-item"><span class="q-num">4.</span><span>Apa standar dokumentasi menurut SWGDE dan IOCE? Mengapa dokumentasi harus ditulis dengan tinta?</span></li>
+      <li class="q-item"><span class="q-num">5.</span><span>Apa itu dual authentication dan sebutkan 3 tipe yang ada (something you are/know/have)?</span></li>
+    </ul>
+  </div>
+
+  <div class="tip-box">
+    Fokus ujian kemungkinan besar pada: definisi + perbandingan (HDD vs SSD, lossy vs lossless, rm vs shred, FDISK vs DISKPART), prosedur step-by-step (chain of custody, disk imaging, tahapan investigasi), dan penerapan tools (MD5 hash, Autopsy, write blocker). Hafalkan urutan order of volatility dan evolusi Linux file system karena sering muncul.
+  </div>
+
+</div>
